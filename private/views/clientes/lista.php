@@ -95,7 +95,7 @@ $ligacao = null;
                                                     <i class="fa-solid fa-eye"></i>
                                                 </a>
 
-                                                <a href="editar.php?id=<?= $cliente->id ?>" class="btn btn-sm btn-outline-warning">
+                                                <a href="editar.php?id_cliente=<?= aes_encrypt($cliente->id) ?>" class="btn btn-sm btn-outline-warning">
                                                     <i class="fa-regular fa-pen-to-square"></i>
                                                 </a>
 
